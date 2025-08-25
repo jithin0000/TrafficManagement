@@ -1,5 +1,16 @@
 package org.jithin.core.traffic;
 
+/**
+ * p -> INITIAL LIGHT IS RED
+ * q -> AFTER 3 s it should change to GREEN
+ * r -> AFTER 4s it should change to YELLOW
+ * s -> AFTER 5s it should change to RED AGAIN
+ * t -> vehicle can pass
+ * r ^ q -> t
+ * p ^ q -> -t
+ *
+ *
+ */
 public class TrafficSignalController {
     private TrafficSignalColor nsSignal; // north south color
     private TrafficSignalColor ewSignal; // east west color
